@@ -1,5 +1,8 @@
 Welcome to the fintech_service wiki!
 
+### clone後に行うbundle installのコマンド
+`bundle install --path vendor/bundle -j4`
+
 ### 起動コマンド
 `bundle exec rails s`
 
